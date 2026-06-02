@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Musaltex Art Gallery | Luxury Art Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.95);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,215,0,.2);
+}
+
+.logo{
+    font-family:'Cinzel',serif;
+    font-size:32px;
+    color:#FFD700;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,.75),
+    rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-family:'Cinzel',serif;
+    font-size:70px;
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 40px;
+    background:#FFD700;
+    color:black;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+    font-size:50px;
+    color:#FFD700;
+    font-family:'Cinzel',serif;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#121212;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+    border:1px solid rgba(255,215,0,.1);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:#ccc;
+}
+
+.price{
+    color:#FFD700;
+    font-size:22px;
+    margin-top:15px;
+    font-weight:600;
+}
+
+.artist{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.artist img{
+    width:100%;
+    border-radius:20px;
+}
+
+.artist h2{
+    color:#FFD700;
+    margin-bottom:20px;
+    font-family:'Cinzel',serif;
+    font-size:40px;
+}
+
+.artist p{
+    line-height:1.9;
+    color:#ddd;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+}
+
+.whatsapp{
+    display:inline-block;
+    margin-top:25px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,.1);
+    color:#999;
+}
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.artist{
+    grid-template-columns:1fr;
+}
+
+nav{
+    display:none;
+}
+
+.section-title{
+    font-size:36px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MUSALTEX ART</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#artist">Artist</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+<div>
+<h1>Luxury Art Gallery</h1>
+
+<p>
+Discover exclusive artwork, premium collections,
+creative masterpieces and timeless visual stories.
+Welcome to Musaltex Art Gallery.
+</p>
+
+<a href="#gallery" class="btn">
+Explore Collection
+</a>
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title reveal">
+Featured Collection
+</h2>
+
+<div class="gallery">
+
+<div class="card reveal">
+<img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5">
+
+<div class="card-content">
+<h3>Golden Dreams</h3>
+<p>Premium handcrafted artwork.</p>
+<div class="price">₦250,000</div>
+</div>
+</div>
+
+<div class="card reveal">
+<img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968">
+
+<div class="card-content">
+<h3>Royal Heritage</h3>
+<p>Luxury artistic expression.</p>
+<div class="price">₦350,000</div>
+</div>
+</div>
+
+<div class="card reveal">
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f">
+
+<div class="card-content">
+<h3>African Soul</h3>
+<p>Inspired by culture and beauty.</p>
+<div class="price">₦500,000</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="artist">
+
+<div class="artist">
+
+<img class="reveal"
+src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d">
+
+<div class="reveal">
+
+<h2>About The Artist</h2>
+
+<p>
+Musaltex Art Gallery showcases unique artistic creations
+designed to inspire collectors, art lovers, and galleries
+worldwide. Each piece reflects creativity, passion,
+culture, and craftsmanship.
+</p>
+
+<br>
+
+<p>
+Our mission is to bring luxury art experiences to clients
+through exceptional visual storytelling and timeless
+masterpieces.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title reveal">
+Get In Touch
+</h2>
+
+<p>📞 08029857890</p>
+
+<p>📍 Zoo Road, Shagari Quarters, Kano, Nigeria</p>
+
+<p>🎨 Musaltex Art Gallery</p>
+
+<a
+class="whatsapp"
+href="https://wa.me/2348029857890"
+target="_blank">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<footer>
+© 2026 MUSALTEX ART GALLERY — All Rights Reserved
+</footer>
+
+<script>
+
+function reveal(){
+
+let reveals=document.querySelectorAll('.reveal');
+
+for(let i=0;i<reveals.length;i++){
+
+let windowHeight=window.innerHeight;
+let revealTop=reveals[i].getBoundingClientRect().top;
+let revealPoint=100;
+
+if(revealTop < windowHeight - revealPoint){
+reveals[i].classList.add('active');
+}
+
+}
+
+}
+
+window.addEventListener('scroll',reveal);
+reveal();
+
+</script>
+
+</body>
+</html>
